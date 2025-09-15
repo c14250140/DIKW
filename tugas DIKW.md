@@ -33,6 +33,6 @@ Jika tidak dikontrol, biaya listrik bulanan bisa meningkat drastis.
 
 Keputusan: Lakukan penghematan dengan memindahkan aktivitas berat (misalnya mencuci) ke jam non-puncak.
 
-Tindakan: Gunakan peralatan hemat energi (lampu LED, AC dengan timer).
+Tindakan: Gunakan peralatan hemat energi (lampu LED, AC dengan timer)
 
 Manfaat: Tagihan listrik berkurang, energi lebih efisien, dan lingkungan lebih ramah.
