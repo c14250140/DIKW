@@ -10,6 +10,7 @@ Tanggal	Pemakaian (kWh)
 2025-01-05	25
 2025-01-06	10
 2025-01-07	15
+
 📈 INFORMATION
 
 Rata-rata pemakaian: 15 kWh per hari.
